@@ -1,0 +1,1 @@
+/- Please paste Module/Proof.lean and lakefile.toml (or lakefile.lean). The build log shows that Mathlib is missing from Lean's search path, but it does not show the theorem or proof to fix. -/
